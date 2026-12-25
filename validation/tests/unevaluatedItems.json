@@ -665,7 +665,7 @@
         },
         {
             "description": "unevaluatedItems with nested unevaluatedItems in then",
-            "comment": "then's annotations only count when if matches",
+            "comment": "then's evaluated items only count when if matches",
             "compatibility": "2019",
             "schema": {
                 "if": { "minItems": 2 },
@@ -687,7 +687,7 @@
         },
         {
             "description": "unevaluatedItems with nested unevaluatedItems in else",
-            "comment": "else's annotations only count when if doesn't match",
+            "comment": "else's evaluated items only count when if doesn't match",
             "compatibility": "2019",
             "schema": {
                 "if": { "minItems": 2 },

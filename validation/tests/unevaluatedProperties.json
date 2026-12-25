@@ -525,7 +525,7 @@
         },
         {
             "description": "unevaluatedProperties with $ref and if/then, then not taken",
-            "comment": "The annotations of a then that isn't applied are dropped, but the annotations from $ref are kept",
+            "comment": "Properties evaluated by a then that isn't applied are dropped, but properties evaluated by $ref are kept",
             "compatibility": "2019",
             "schema": {
                 "type": "object",
